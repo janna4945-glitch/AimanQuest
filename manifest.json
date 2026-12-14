@@ -1,0 +1,142 @@
+
+{
+  "app_metadata": {
+    "app_name": "AimanQuest",
+    "tagline": "Petualangan Edukasi Seru & Aman untuk Anak Usia 2–10 Tahun",
+    "version": "1.0.0",
+    "default_locale": "id-ID",
+    "supported_platforms": ["web", "android", "ios"],
+    "theme": {
+      "primary_color": "#FFD166",
+      "secondary_color": "#4CC9F0",
+      "accent_success": "#06D6A0",
+      "accent_warm": "#FF7B54",
+      "background_cream": "#FFFDF7",
+      "fonts": {
+        "display": "Fredoka",
+        "body": "Nunito"
+      }
+    }
+  },
+  "safety_and_parental_controls": {
+    "ad_free_for_kids": true,
+    "external_links_require_parental_gate": true,
+    "parental_gate_config": {
+      "method": "adult_math_challenge",
+      "min_operand": 12,
+      "max_operand": 29,
+      "session_unlock_minutes": 10
+    },
+    "daily_playtime_reminder_minutes": [30, 45, 60]
+  },
+  "age_groups": [
+    {
+      "id": "age-2-4",
+      "label": "Usia 2–4 Tahun",
+      "stage_name": "Dunia Awal & Pengenalan",
+      "focus_areas": [
+        "Mengenal warna dasar dan bentuk",
+        "Suara hewan dan benda sekitar",
+        "Kosakata harian dan motorik visual"
+      ],
+      "recommended_session_minutes": 15,
+      "badge_reward": "Bintang Pelangi"
+    },
+    {
+      "id": "age-5-7",
+      "label": "Usia 5–7 Tahun",
+      "stage_name": "Penjelajah Cilik",
+      "focus_areas": [
+        "Berhitung dasar (penjumlahan & pengurangan)",
+        "Membaca suku kata dan mengenal huruf",
+        "Kebiasaan baik dan empati sehari-hari"
+      ],
+      "recommended_session_minutes": 25,
+      "badge_reward": "Kompas Penjelajah"
+    },
+    {
+      "id": "age-8-10",
+      "label": "Usia 8–10 Tahun",
+      "stage_name": "Ksatria Logika & Sains",
+      "focus_areas": [
+        "Logika pola, pecahan, dan pemecahan masalah",
+        "Sains alam, lingkungan, dan observasi",
+        "Tanggung jawab, kerja sama, dan kepemimpinan"
+      ],
+      "recommended_session_minutes": 30,
+      "badge_reward": "Mahkota Cendekia"
+    }
+  ],
+  "mini_games": [
+    {
+      "id": "quest-hitung-buah",
+      "title": "Petualangan Hitung Buah",
+      "category": "Matematika & Berhitung",
+      "target_age_groups": ["age-2-4", "age-5-7"],
+      "stars_reward": 10,
+      "difficulty": "mudah"
+    },
+    {
+      "id": "quest-akhlak-harian",
+      "title": "Misi Kebaikan & Akhlak",
+      "category": "Karakter & Sosial",
+      "target_age_groups": ["age-5-7", "age-8-10"],
+      "stars_reward": 15,
+      "difficulty": "menengah"
+    },
+    {
+      "id": "quest-logika-pola",
+      "title": "Jembatan Logika & Pola",
+      "category": "Logika & Sains",
+      "target_age_groups": ["age-8-10"],
+      "stars_reward": 20,
+      "difficulty": "tantangan"
+    }
+  ],
+  "quests": [
+    {
+      "id": "q-01",
+      "game_id": "quest-hitung-buah",
+      "age_group": "age-5-7",
+      "prompt": "Aiman memetik 4 apel merah dan 3 apel hijau di kebun. Berapa jumlah apel Aiman semuanya?",
+      "visual_hint": "4 apel merah + 3 apel hijau",
+      "options": ["6 apel", "7 apel", "8 apel"],
+      "correct_index": 1,
+      "encouragement_message": "Hebat! 4 + 3 memang 7 apel!"
+    },
+    {
+      "id": "q-02",
+      "game_id": "quest-akhlak-harian",
+      "age_group": "age-5-7",
+      "prompt": "Temanmu terjatuh saat bermain di taman dan bukunya berserakan. Apa sikap terbaik yang bisa kamu lakukan?",
+      "visual_hint": "Membantu teman berdiri dan merapikan buku",
+      "options": [
+        "Menertawakannya dari jauh",
+        "Membantu berdiri dan merapikan bukunya",
+        "Langsung pulang tanpa menyapa"
+      ],
+      "correct_index": 1,
+      "encouragement_message": "Luar biasa! Saling menolong bikin pertemanan makin kuat."
+    },
+    {
+      "id": "q-03",
+      "game_id": "quest-logika-pola",
+      "age_group": "age-8-10",
+      "prompt": "Perhatikan pola angka berikut: 2, 6, 12, 20, ... Angka berikutnya adalah?",
+      "visual_hint": "Selisih bertambah +2 setiap langkah (+4, +6, +8, +10)",
+      "options": ["28", "30", "32"],
+      "correct_index": 1,
+      "encouragement_message": "Mantap! Polanya +4, +6, +8, lalu +10 menjadi 30."
+    },
+    {
+      "id": "q-04",
+      "game_id": "quest-hitung-buah",
+      "age_group": "age-2-4",
+      "prompt": "Ada 2 ekor kelinci melompat di rumput, lalu datang 1 kelinci lagi. Jadi ada berapa kelinci?",
+      "visual_hint": "2 kelinci + 1 kelinci",
+      "options": ["2 kelinci", "3 kelinci", "5 kelinci"],
+      "correct_index": 1,
+      "encouragement_message": "Pintar sekali! Ada 3 kelinci lucu!"
+    }
+  ]
+}
